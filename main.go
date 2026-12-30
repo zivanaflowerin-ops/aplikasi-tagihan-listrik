@@ -58,11 +58,11 @@ func main() {
 	total = total + denda
 
 	fmt.Println("\nNama:", nama)
-	fmt.Println("Golongan:", golongan)
-	fmt.Println("Pemakaian:", pemakaian, "kWh")
-	fmt.Println("Tarif dasar: Rp", tarif)
-	fmt.Println("Biaya listrik: Rp", biaya)
-	fmt.Println("Subsidi: Rp", subsidi)
-	fmt.Println("Denda: Rp", denda)
-	fmt.Println("Total tagihan: Rp", total)
+	fmt.Printf("Golongan: %s\n", golongan)
+	fmt.Printf("Pemakaian: %.2f kWh\n", pemakaian)
+	fmt.Printf("Tarif dasar: Rp %.0f\n", tarif)
+	fmt.Printf("Biaya listrik: Rp %.0f\n", biaya)
+	fmt.Printf("Subsidi: Rp %.0f\n", subsidi)
+	fmt.Printf("Denda: Rp %.0f\n", denda)
+	fmt.Printf("Total tagihan: Rp %.0f\n", total)
 }
